@@ -2,6 +2,6 @@
 
 ## Testing Webhooks
 
-### Gollum 1
+### Gollum
 
 
